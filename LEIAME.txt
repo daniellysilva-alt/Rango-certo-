@@ -1,0 +1,4 @@
+Rango Certo (PWA)
+1. Hospede esta pasta em HTTPS (GitHub Pages, Netlify ou Vercel).
+2. Abra o link no celular e use "Adicionar à tela inicial" / "Instalar app".
+Também funciona abrindo index.html direto no navegador (sem instalação).
